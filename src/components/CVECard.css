@@ -1,0 +1,114 @@
+.cve-card {
+  grid-column: span 2;
+}
+
+.cve-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cve-item {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.cve-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.cve-id {
+  font-family: 'Fira Code', 'Courier New', monospace;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--accent-blue);
+  text-decoration: none;
+}
+
+.cve-id:hover {
+  text-decoration: underline;
+}
+
+.cve-severity {
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.severity-critical {
+  background: rgba(239, 68, 68, 0.2);
+  color: var(--accent-red);
+}
+
+.severity-high {
+  background: rgba(249, 115, 22, 0.2);
+  color: #f97316;
+}
+
+.severity-medium {
+  background: rgba(234, 179, 8, 0.2);
+  color: var(--accent-yellow);
+}
+
+.severity-low {
+  background: rgba(59, 130, 246, 0.2);
+  color: var(--accent-blue);
+}
+
+.cve-description {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.cve-healthcare-relevance {
+  font-size: 0.8125rem;
+  color: var(--accent-purple);
+  background: rgba(168, 85, 247, 0.1);
+  padding: 0.5rem;
+  border-radius: 4px;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cve-meta {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.cve-meta span {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.cve-meta .patched {
+  color: var(--accent-green);
+}
+
+.cve-meta .unpatched {
+  color: var(--accent-red);
+}
+
+@media (max-width: 768px) {
+  .cve-card {
+    grid-column: span 1;
+  }
+
+  .cve-meta {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+}

@@ -1,0 +1,30 @@
+.resiliency-score {
+  grid-column: span 1;
+}
+
+.score-breakdown {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.breakdown-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+}
+
+.breakdown-label {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+}
+
+.breakdown-value {
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.breakdown-low { color: var(--accent-green); }
+.breakdown-medium { color: var(--accent-yellow); }
+.breakdown-high { color: var(--accent-red); }
